@@ -4,12 +4,13 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import Section from "@/components/wrapper/Section.astro";
 import Heading from "@/components/typography/Heading.astro";
 import Paragraph from "@/components/typography/Paragraph.astro";
+import { SITE_NAME } from "@/consts.ts";
 ---
 
 <BaseLayout title="Overview">
   <Section>
     <Heading tag="h1">
-      James Peters
+      {SITE_NAME}
     </Heading>
 
     <Paragraph>

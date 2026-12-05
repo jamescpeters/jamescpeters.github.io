@@ -1,5 +1,5 @@
 /** Site name. Appended to every page title and used as `og:site_name`. */
-export const SITE_NAME = "James Peters";
+export const SITE_NAME = "James C. Peters";
 /** Fallback meta description for pages that don't set their own. */
 export const SITE_DESCRIPTION =
 "Industrial-Organizational Psychology, " +
