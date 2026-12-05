@@ -4,7 +4,7 @@ export interface SeoProps {
   title?: string;
   /** Page and social description. Defaults to `SITE_DESCRIPTION`. */
   description?: string;
-  /** Social image. Defaults to `/og-image.jpg`. */
+  /** Optional image for link previews. */
   image?: string;
   /** Open Graph type. */
   type?: "website" | "article";
